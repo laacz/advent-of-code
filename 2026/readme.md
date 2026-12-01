@@ -1,0 +1,9 @@
+# Advent of Code 2026
+
+https://adventofcode.com/2026
+
+Go, but manual. In these agentic days when we usually do not see the code anymore, this is a throwback to those old days when tradcoders were all around, when we thought that code is all we do. That was a year ago or so. Firing up an editor with no AI and off we go. Golang, since it calms me. Or used to.
+
+## Day 1
+
+OK. I've forgotten how to write code. I can read it fine, adjust and edit as well. Writing is not as seamingless as it was. Day itself was trivial.
