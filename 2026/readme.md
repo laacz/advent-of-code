@@ -7,3 +7,7 @@ Go, but manual. In these agentic days when we usually do not see the code anymor
 ## Day 1
 
 OK. I've forgotten how to write code. I can read it fine, adjust and edit as well. Writing is not as seamingless as it was. Day itself was trivial.
+
+## Day 2
+
+Second part got me scratching my head first. Initial solution for part 2 was a bit lengthy, but optimized version once I understood the approach, was very satisfying.
