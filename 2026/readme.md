@@ -11,3 +11,7 @@ OK. I've forgotten how to write code. I can read it fine, adjust and edit as wel
 ## Day 2
 
 Second part got me scratching my head first. Initial solution for part 2 was a bit lengthy, but optimized version once I understood the approach, was very satisfying.
+
+## Day 3
+
+Where do I beg for mercy to off-by-one gods?
