@@ -6,7 +6,7 @@ Go, but manual. In these agentic days when we usually do not see the code anymor
 
 ## Day 1
 
-OK. I've forgotten how to write code. I can read it fine, adjust and edit as well. Writing is not as seamingless as it was. Day itself was trivial.
+OK. I've forgotten how to write code. I can read it fine, adjust and edit as well. Writing is not as seamless as it was. Day itself was trivial.
 
 ## Day 2
 
@@ -19,3 +19,7 @@ Where do I beg for mercy to off-by-one gods?
 ## Day 4
 
 Pretty straightforward. Part 2 did not require new solution.
+
+## Day 5
+
+Simple enough part 1. Did not roll my own bigmath this time. Part 2 - max 10k states, just keep pressing. Same implementation. Deviated from 'day1'/'day2' funcs. Free at last.
