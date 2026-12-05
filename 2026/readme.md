@@ -15,3 +15,7 @@ Second part got me scratching my head first. Initial solution for part 2 was a b
 ## Day 3
 
 Where do I beg for mercy to off-by-one gods?
+
+## Day 4
+
+Pretty straightforward. Part 2 did not require new solution.
