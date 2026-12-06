@@ -23,3 +23,7 @@ Pretty straightforward. Part 2 did not require new solution.
 ## Day 5
 
 Simple enough part 1. Did not roll my own bigmath this time. Part 2 - max 10k states, just keep pressing. Same implementation. Deviated from 'day1'/'day2' funcs. Free at last.
+
+## Day 6
+
+Easy part 1. Just sneak up on the center. Flood. Second part made me scratch my head.
