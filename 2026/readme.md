@@ -27,3 +27,7 @@ Simple enough part 1. Did not roll my own bigmath this time. Part 2 - max 10k st
 ## Day 6
 
 Easy part 1. Just sneak up on the center. Flood. Second part made me scratch my head.
+
+## Day 7
+
+Part 1 was a thinker, but I was unable to do part 2 without hints from AI.
