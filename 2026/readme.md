@@ -31,3 +31,7 @@ Easy part 1. Just sneak up on the center. Flood. Second part made me scratch my 
 ## Day 7
 
 Part 1 was a thinker, but I was unable to do part 2 without hints from AI.
+
+## Day 8
+
+It was already clear what the part 2 will be up to. So I came prepared. We just go backwards.
