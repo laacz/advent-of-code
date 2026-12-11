@@ -48,3 +48,6 @@ Part 1 BFS. I don't miss it. Therefore spent some time on pprint instead. After 
 
 ![Some colors at last](https://raw.githubusercontent.com/laacz/advent-of-code/main/2026/day10.png?raw=true)
 
+## Day 11
+
+Two in one - computer with more parsing than I like, and intervals. First I thought second part is a tree, but it did not fit into memory.
