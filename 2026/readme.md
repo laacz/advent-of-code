@@ -35,3 +35,9 @@ Part 1 was a thinker, but I was unable to do part 2 without hints from AI.
 ## Day 8
 
 It was already clear what the part 2 will be up to. So I came prepared. We just go backwards.
+
+## Day 9
+
+Fun little deduction with lotta code in part1. Second part involved walking a newly added trace and realatively small, yet tricky to debug addon to the first.
+
+![Thinking of Bowie, not electricity](https://raw.githubusercontent.com/laacz/advent-of-code/main/2026/day09.png?raw=true)
