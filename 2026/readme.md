@@ -41,3 +41,10 @@ It was already clear what the part 2 will be up to. So I came prepared. We just 
 Fun little deduction with lotta code in part1. Second part involved walking a newly added trace and realatively small, yet tricky to debug addon to the first.
 
 ![Thinking of Bowie, not electricity](https://raw.githubusercontent.com/laacz/advent-of-code/main/2026/day09.png?raw=true)
+
+## Day 10 
+
+Part 1 BFS. I don't miss it. Therefore spent some time on pprint instead. After that I spent some time (a lot of some time) on part2. Those damned 12 robots spoiled the party. Simplified A\* without a queue and memory. Made me look for a hint (A\* part).
+
+![Some colors at last](https://raw.githubusercontent.com/laacz/advent-of-code/main/2026/day10.png?raw=true)
+
